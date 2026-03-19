@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Note</title>
+</head>
+<body>
+
+<h1>Add Note</h1>
+
+<a href="/">Back to Notes</a>
+
+<form method="POST">
+    {% csrf_token %}
+
+    <label>Title:</label><br>
+    <input type="text" name="title"><br><br>
+
+    <label>Content:</label><br>
+    <textarea name="content"></textarea><br><br>
+
+    <button type="submit">Save Note</button>
+</form>
+
+</body>
+</html>
